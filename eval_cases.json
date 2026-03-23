@@ -1,0 +1,58 @@
+[
+  {
+    "id": "overview_top3",
+    "category": "overview",
+    "query": "先概览这份数据，再给我前 3 个最值得关注的通道",
+    "expected_tools": ["dataset_overview"],
+    "expected_first_tool": "dataset_overview"
+  },
+  {
+    "id": "top5_channels",
+    "category": "ranking",
+    "query": "给我前 5 个最值得关注的通道，并简要说明理由",
+    "expected_tools": ["top_channels"],
+    "expected_first_tool": "top_channels"
+  },
+  {
+    "id": "channel_detail_ch24",
+    "category": "detail",
+    "query": "详细分析 Ch24 这个通道",
+    "expected_tools": ["channel_detail"],
+    "expected_first_tool": "channel_detail"
+  },
+  {
+    "id": "compare_ch3_ch18",
+    "category": "comparison",
+    "query": "比较 Ch3 和 Ch18，并解释更推荐继续分析哪个通道",
+    "expected_tools": ["compare_channels"],
+    "expected_first_tool": "compare_channels"
+  },
+  {
+    "id": "compare_ch23_ch24",
+    "category": "comparison",
+    "query": "比较 Ch23 和 Ch24 的表现差异",
+    "expected_tools": ["compare_channels"],
+    "expected_first_tool": "compare_channels"
+  },
+  {
+    "id": "similarity_three_channels",
+    "category": "similarity",
+    "query": "比较 Ch23、Ch24、Ch18 的相似性，并推荐一个最值得继续分析的通道",
+    "expected_tools": ["channel_similarity"],
+    "expected_first_tool": "channel_similarity"
+  },
+  {
+    "id": "experiment_search_basic",
+    "category": "experiment",
+    "query": "帮我做一次参数实验搜索，推荐最优配置，并总结推荐理由",
+    "expected_tools": ["experiment_search"],
+    "expected_first_tool": "experiment_search"
+  },
+  {
+    "id": "experiment_search_brief",
+    "category": "experiment",
+    "query": "在这份数据上比较多组信号处理参数，并给出推荐配置",
+    "expected_tools": ["experiment_search"],
+    "expected_first_tool": "experiment_search"
+  }
+]

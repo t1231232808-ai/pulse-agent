@@ -1,0 +1,15 @@
+# Core data and signal processing
+numpy
+pandas
+scipy
+matplotlib
+openpyxl
+
+# Agent and LLM integration
+openai>=1.40.0
+llama-index-core
+llama-index-llms-openai
+llama-index-llms-openai-like
+
+# Demo UI
+streamlit
